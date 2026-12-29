@@ -1,5 +1,5 @@
-#live tracker for biggest colored oblect
-##quick start
+# live tracker for biggest colored oblect
+## quick start
 ```bash
     #create environment
     python3 -m venv env
