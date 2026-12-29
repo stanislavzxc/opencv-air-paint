@@ -1,4 +1,4 @@
-# live tracker for biggest colored oblect
+# live tracker for biggest colored object
 ## quick start
 ```bash
     #create environment
